@@ -1,0 +1,49 @@
+body{
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+transition:0.5s;
+}
+
+.dark{
+background:#222;
+color:white;
+}
+
+h1{
+background:#4facfe;
+color:white;
+padding:15px;
+}
+
+.form input{
+padding:10px;
+margin:5px;
+}
+
+button{
+padding:10px 15px;
+background:#4facfe;
+color:white;
+border:none;
+cursor:pointer;
+margin:5px;
+}
+
+#bookList{
+margin-top:20px;
+}
+
+.book{
+background:white;
+margin:10px auto;
+padding:15px;
+width:300px;
+border-radius:5px;
+box-shadow:0 0 5px gray;
+}
+
+.dark .book{
+background:#333;
+color:white;
+}
